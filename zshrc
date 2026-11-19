@@ -27,6 +27,7 @@ ZSH_THEME="robbyrussell"
 # zstyle ':omz:update' mode disabled  # disable automatic updates
 # zstyle ':omz:update' mode auto      # update automatically without asking
 # zstyle ':omz:update' mode reminder  # just remind me to update when it's time
+zstyle ':omz:update' mode auto      # update automatically without asking
 
 # Uncomment the following line to change how often to auto-update (in days).
 # zstyle ':omz:update' frequency 13
@@ -74,7 +75,6 @@ plugins=(
     git
     zsh-autosuggestions
     zsh-syntax-highlighting
-    ohmyzsh-full-autoupdate
 )
 
 source $ZSH/oh-my-zsh.sh
