@@ -74,6 +74,7 @@ plugins=(
     git
     zsh-autosuggestions
     zsh-syntax-highlighting
+    ohmyzsh-full-autoupdate
 )
 
 source $ZSH/oh-my-zsh.sh
