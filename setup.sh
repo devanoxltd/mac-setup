@@ -1,10 +1,17 @@
 #!/bin/bash
 
-curl curl -s https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/zprofile > ~/.zprofile
+curl -fsSL https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/zprofile > ~/.zprofile
 
 # Install Homebrew
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-eval "$(/opt/homebrew/bin/brew shellenv)"
+if [[ -x /opt/homebrew/bin/brew ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+elif [[ -x /usr/local/bin/brew ]]; then
+  eval "$(/usr/local/bin/brew shellenv)"
+else
+  echo "Homebrew installation was not found." >&2
+  exit 1
+fi
 
 # Install brew packages
 brew install --cask google-chrome
@@ -28,7 +35,7 @@ brew install --cask phpmon
 brew install --cask vlc
 brew install --cask firefox
 
-brew install bruno
+brew install --cask bruno
 brew install --cask pearcleaner # https://github.com/alienator88/Pearcleaner
 brew install --cask hiddenbar # https://github.com/dwarvesf/hidden
 brew install --cask slack
@@ -36,9 +43,9 @@ brew install --cask postman
 brew install --cask docker
 brew install --cask minisim # https://github.com/okwasniewski/MiniSim
 brew install --cask pika # https://github.com/superhighfives/pika
-brew install stats # https://github.com/exelban/stats
+brew install --cask stats # https://github.com/exelban/stats
 brew install --cask beekeeper-studio # https://github.com/beekeeper-studio/beekeeper-studio
-brew install maccy # https://github.com/p0deje/Maccy
+brew install --cask maccy # https://github.com/p0deje/Maccy
 brew install --cask tomatobar # https://github.com/ivoronin/TomatoBar
 brew install --cask keepingyouawake # https://github.com/newmarcel/KeepingYouAwake
 brew install --cask keka # https://www.keka.io/en/ # https://github.com/aonez/Keka?tab=readme-ov-file
@@ -46,7 +53,7 @@ brew install --cask monitorcontrol #https://github.com/MonitorControl/MonitorCon
 
 # Install composer packages
 composer global require mrchetan/php_standard
-ln -s .composer/vendor/mrchetan/php_standard/ ~/php_standard
+ln -s "$HOME/.composer/vendor/mrchetan/php_standard" "$HOME/php_standard"
 
 composer global require laravel/installer
 
@@ -59,16 +66,16 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 
 # Replace zshrc file
 # zshrc file is located at ~/.zshrc
-curl curl -s https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/zshrc > ~/.zshrc
+curl -fsSL https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/zshrc > ~/.zshrc
 
-# reload zshrc file
-source ~/.zshrc
+# Make Composer's global binaries available to this Bash script
+export PATH="$HOME/.composer/vendor/bin:$PATH"
 
 # valet install
 valet install
 
-mkdir ~/.config/valet/templates
-curl curl -s https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/templates/404.html > ~/.config/valet/templates/404.html
+mkdir -p ~/.config/valet/templates
+curl -fsSL https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/templates/404.html > ~/.config/valet/templates/404.html
 
 
 # Install GPG on macOS using Homebrew
