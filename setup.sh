@@ -14,10 +14,10 @@ else
 fi
 
 # Install brew packages
-brew install --cask google-chrome
-brew install --cask visual-studio-code
-brew install --cask ngrok
-brew install --cask warp
+# brew install --cask google-chrome
+# brew install --cask visual-studio-code
+brew install ngrok
+# brew install --cask warp
 
 
 brew install git
