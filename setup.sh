@@ -68,8 +68,10 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 # zshrc file is located at ~/.zshrc
 curl -fsSL https://raw.githubusercontent.com/devanoxLtd/mac-setup/main/zshrc > ~/.zshrc
 
+# reload zshrc file
+source ~/.zshrc
 # Make Composer's global binaries available to this Bash script
-export PATH="$HOME/.composer/vendor/bin:$PATH"
+# export PATH="$HOME/.composer/vendor/bin:$PATH"
 
 # valet install
 valet install
