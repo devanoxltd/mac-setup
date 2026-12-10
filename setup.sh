@@ -29,27 +29,27 @@ brew install node
 brew install mysql
 brew services start mysql
 
-brew tap nicoverbruggen/homebrew-cask
+# brew tap nicoverbruggen/homebrew-cask
 
-brew install --cask phpmon
-brew install --cask vlc
-brew install --cask firefox
+# brew install --cask phpmon
+# brew install --cask vlc
+# brew install --cask firefox
 
-brew install --cask bruno
+# brew install --cask bruno
 brew install --cask pearcleaner # https://github.com/alienator88/Pearcleaner
-brew install --cask hiddenbar # https://github.com/dwarvesf/hidden
-brew install --cask slack
-brew install --cask postman
-brew install --cask docker
-brew install --cask minisim # https://github.com/okwasniewski/MiniSim
-brew install --cask pika # https://github.com/superhighfives/pika
-brew install --cask stats # https://github.com/exelban/stats
-brew install --cask beekeeper-studio # https://github.com/beekeeper-studio/beekeeper-studio
-brew install --cask maccy # https://github.com/p0deje/Maccy
-brew install --cask tomatobar # https://github.com/ivoronin/TomatoBar
+# brew install --cask hiddenbar # https://github.com/dwarvesf/hidden
+# brew install --cask slack
+# brew install --cask postman
+# brew install --cask docker
+# brew install --cask minisim # https://github.com/okwasniewski/MiniSim
+# brew install --cask pika # https://github.com/superhighfives/pika
+brew install stats # https://github.com/exelban/stats
+# brew install --cask beekeeper-studio # https://github.com/beekeeper-studio/beekeeper-studio
+brew install maccy # https://github.com/p0deje/Maccy
+# brew install --cask tomatobar # https://github.com/ivoronin/TomatoBar
 brew install --cask keepingyouawake # https://github.com/newmarcel/KeepingYouAwake
-brew install --cask keka # https://www.keka.io/en/ # https://github.com/aonez/Keka?tab=readme-ov-file
-brew install --cask monitorcontrol #https://github.com/MonitorControl/MonitorControl
+# brew install --cask keka # https://www.keka.io/en/ # https://github.com/aonez/Keka?tab=readme-ov-file
+brew install --cask monitorcontrol # https://github.com/MonitorControl/MonitorControl
 
 # Install composer packages
 composer global require mrchetan/php_standard
