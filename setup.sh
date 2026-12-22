@@ -15,8 +15,8 @@ fi
 
 # Install brew packages
 # brew install --cask google-chrome
-# brew install --cask visual-studio-code
-brew install ngrok
+brew install --cask visual-studio-code
+# brew install ngrok
 # brew install --cask warp
 
 
